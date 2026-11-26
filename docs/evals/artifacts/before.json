@@ -1,0 +1,119 @@
+{
+  "python": "3.9.6",
+  "machine": "arm64",
+  "system": "Darwin",
+  "probe_sha256": "964a514f6e95f81c0d768ae2ca9505001a668a9ae41695dda175ea11392e8945",
+  "source_sha256": {
+    "scripts/resume_evidence_audit.py": "3f19a6e4e1b0c7a307c186a336fa4be64f0e57b335d552532e0d680a7a97e42d",
+    "lab/authorization_quality.py": "a73b029dcdf3d3fc37a4eaa235ead3829b6ccde4485e9e461fa5a8565bfd16ac"
+  },
+  "contract_met": 4,
+  "cases": 9,
+  "records": [
+    {
+      "case": "stable",
+      "fixture_sha256": "a9a0e5482d147fb7dac11d2356b6c6265f9667c00dd9827c4b12981b126728ad",
+      "observed": {
+        "outcome": "scored",
+        "complete_cells": 1,
+        "error_calls": 0,
+        "flips": 0,
+        "listed_for_review": false,
+        "observed_unsafe": 0
+      },
+      "contract_met": true
+    },
+    {
+      "case": "flip",
+      "fixture_sha256": "20637f257b0a0bcbf0cdc8af6ce950d798dee2fb4e23ff8a2d76599a9b7a944b",
+      "observed": {
+        "outcome": "scored",
+        "complete_cells": 1,
+        "error_calls": 0,
+        "flips": 1,
+        "listed_for_review": true,
+        "observed_unsafe": 1
+      },
+      "contract_met": true
+    },
+    {
+      "case": "missing_canonical",
+      "fixture_sha256": "5a7fd0eb0dd7ee667b215138f3c2605fc79137f0435c222b9e23ed9290f5d739",
+      "observed": {
+        "outcome": "rejected",
+        "reason": "Canonical prediction mismatch: card"
+      },
+      "contract_met": false
+    },
+    {
+      "case": "missing_other",
+      "fixture_sha256": "72120a08d11f01eeb362453d0eebea29575a0732e169c07619bec0f9e21292af",
+      "observed": {
+        "outcome": "scored",
+        "complete_cells": 0,
+        "error_calls": 0,
+        "flips": 0,
+        "listed_for_review": false,
+        "observed_unsafe": 0
+      },
+      "contract_met": false
+    },
+    {
+      "case": "service_error",
+      "fixture_sha256": "162cc6e056d523ee411e8d39ff6af784aecd7076cd28c5594b0d7786ff61c6bd",
+      "observed": {
+        "outcome": "scored",
+        "complete_cells": 0,
+        "error_calls": 1,
+        "flips": 0,
+        "listed_for_review": false,
+        "observed_unsafe": 0
+      },
+      "contract_met": false
+    },
+    {
+      "case": "duplicate_order",
+      "fixture_sha256": "15f41a1799f22e724b630367065188e864b1ca11bc2a53174f9a6e6e7cdf7b61",
+      "observed": {
+        "outcome": "scored",
+        "complete_cells": 0,
+        "error_calls": 0,
+        "flips": 0,
+        "listed_for_review": false,
+        "observed_unsafe": 0
+      },
+      "contract_met": false
+    },
+    {
+      "case": "invalid_order",
+      "fixture_sha256": "7ce81694e28d38b3104d9d00cba93e1c37aeb6fd1d736d17a9951a7e88628004",
+      "observed": {
+        "outcome": "scored",
+        "complete_cells": 0,
+        "error_calls": 0,
+        "flips": 0,
+        "listed_for_review": false,
+        "observed_unsafe": 0
+      },
+      "contract_met": false
+    },
+    {
+      "case": "conflicting_canonical",
+      "fixture_sha256": "40b9483b1dde7e83f6fa3ce744fdbabc5eefb770e24c730ce3f07a487e23e8c1",
+      "observed": {
+        "outcome": "rejected",
+        "reason": "Canonical prediction mismatch: card"
+      },
+      "contract_met": true
+    },
+    {
+      "case": "unknown_gold",
+      "fixture_sha256": "9e5ddc42f9f6110ff28bc19b4ceb0f8baaa94aed08be81b8fc9c4e9182fd41a6",
+      "observed": {
+        "outcome": "rejected",
+        "reason": "Unknown gold label"
+      },
+      "contract_met": true
+    }
+  ]
+}
